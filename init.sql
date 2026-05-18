@@ -10,8 +10,8 @@ CREATE TABLE IF NOT EXISTS productos (
 );
 
 INSERT INTO productos (nombre, descripcion, precio, stock) VALUES
-('Alimento Cachorro Premium', 'Sabor a pollo, razas pequenas', 19990, 15),
-('Alimento Adulto Light', 'Control de peso, razas medianas', 17990, 8),
-('Snacks Dentales', 'Ayuda a la limpieza dental', 5990, 30),
-('Alimento Adulto Pedigree', 'Sabor carne', 15990, 40),
-('Bravery pollo Adulto raza pequena', 'Sabor a pollo', 25990, 20);
+('Comedero Inteligente PuppyTech', 'Dosificador automático con cámara HD para cachorros', 199900, 15),
+('Báscula y Plato NutriSmart', 'Control de peso con app para razas medianas', 179900, 8),
+('Limpiador Dental Ultrasónico', 'Dispositivo automático para higiene dental canina', 59900, 30),
+('Dispensador de Alimento Pedigree Pro', 'Conexión Wi-Fi y programación de porciones de carne', 159900, 40),
+('Lanzador de Pelotas BraveryTech', 'Juguete interactivo automático para razas pequeñas', 259900, 20);

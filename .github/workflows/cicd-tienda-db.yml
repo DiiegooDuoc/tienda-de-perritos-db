@@ -1,4 +1,4 @@
-name: CI/CD Tienda Perritos - DB
+name: CI/CD Innovatech Chile - Tienda Perritos - DB
 
 on:
   push:
